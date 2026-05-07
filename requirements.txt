@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pdfplumber
+python-dotenv
+scikit-learn
+requests
+python-multipart
